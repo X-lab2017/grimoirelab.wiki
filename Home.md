@@ -38,7 +38,7 @@ GrimoireLab 的大部分组件是用 Python 写的，各个组件对外单独提
 
 ![image.png](https://cdn.nlark.com/yuque/0/2020/png/878740/1594809867676-6666aa31-efed-4326-bd9a-e59ec47e56a2.png#align=left&display=inline&height=384&margin=%5Bobject%20Object%5D&name=image.png&originHeight=768&originWidth=1729&size=1141676&status=done&style=none&width=864.5)
 
-![](https://cdn.nlark.com/yuque/0/2020/png/878740/1594107585180-99561dcc-c326-4e35-8e5c-cbaf80deeeac.png#align=left&display=inline&height=449&margin=%5Bobject%20Object%5D&originHeight=449&originWidth=1067&size=0&status=done&style=none&width=1067)
+![](https://chaoss.github.io/grimoirelab-tutorial/basics/figs/grimoirelab-all-dashboard.png)
 
 上图为整体架构图。绿框为组件，箭头表示数据流：
 
