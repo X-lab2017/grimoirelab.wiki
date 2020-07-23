@@ -1,6 +1,4 @@
-# GrimoireLab Gitee 插件操作手册
-
-> 注：以下内容与 [Grimoirelab 运行手册](https://www.yuque.com/heming-ald1d/dgdz57/qmra4b) 内容相差不大，仅为部分配置文件差异。
+> 注：以下内容与 [GrimoireLab 极简操作手册](https://github.com/X-lab2017/grimoirelab/wiki/GrimoireLab-%E6%9E%81%E7%AE%80%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C) 内容相差不大，仅为部分配置文件差异。
 
 ## 环境
 #### 0）硬件
