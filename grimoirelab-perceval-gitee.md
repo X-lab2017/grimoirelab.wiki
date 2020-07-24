@@ -8,7 +8,7 @@
 
 **涉及组件：grimoirelab-perceval**
 
-**代码地址：**[https://github.com/WillemJiang/grimoirelab-perceval-gitee](https://github.com/WillemJiang/grimoirelab-perceval-gitee)**
+**代码地址：**[https://github.com/WillemJiang/grimoirelab-perceval-gitee](https://github.com/WillemJiang/grimoirelab-perceval-gitee)
 
 ## 2、核心业务点
 
