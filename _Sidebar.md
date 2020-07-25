@@ -2,8 +2,8 @@
 
 * GrimoireLab Introduction
   * [How to run GrimoireLab](https://github.com/X-lab2017/grimoirelab/wiki/How-to-run-GrimoireLab)
-* GrimoireLab-Gitee Introduction
+* GrimoireLab-Gitee Intr
   * [How to run GrimoireLab-Gitee](https://github.com/X-lab2017/grimoirelab/wiki/How-to-run-GrimoireLab-Gitee)
-  * [Intro of grimoirelab-perceval-gitee](https://github.com/X-lab2017/grimoirelab/wiki/grimoirelab-perceval-gitee)
-  * [Intro of grimoirelab-elk-gitee](https://github.com/X-lab2017/grimoirelab/wiki/grimoirelab-elk-gitee)
-  * [Intro of grimoirelab-sigils-gitee](https://github.com/X-lab2017/grimoirelab/wiki/grimoirelab-sigils-gitee)
+  * [Grimoirelab-perceval-gitee Intro](https://github.com/X-lab2017/grimoirelab/wiki/grimoirelab-perceval-gitee)
+  * [Grimoirelab-elk-gitee Intro](https://github.com/X-lab2017/grimoirelab/wiki/grimoirelab-elk-gitee)
+  * [Grimoirelab-sigils-gitee Intro](https://github.com/X-lab2017/grimoirelab/wiki/grimoirelab-sigils-gitee)
