@@ -105,6 +105,13 @@ $ sirmordred -c setup-secured-gitee-source-code.cfg
 大功告成！打开 [http://localhost:5601/](http://localhost:5601/) 即可看到效果。
 
 ## 问题汇总
+- **Q：访问 Kibiter 默认的账号和密码是多少？**
+
+A：admin / admin
+
+- **Q：在 `setup-secured-gitee-source-code.cfg` 中需要配置 Gitee 的 token 吗？**
+
+A：Gitee 不需要，留空就可以。如果是 GitHub Issues/PRs 需要。
 
 - **Q：从 GitHub 拉取仓库速度慢，怎么办？**
 
