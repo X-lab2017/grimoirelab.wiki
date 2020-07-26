@@ -45,10 +45,10 @@ $ python3 setup.py develop
 $ cd xxx/grimoirelab/default-grimoirelab-settings/
 
 # 生成 raw index 及 enriched index。每次修改完 grimoireelk-gitee 可运行该命令更新。
-$ python3 micro.py --raw --enrich --cfg setup-secured-gitee-source-code.cfg --backends git gitee gitee:pull gitee:repo github github:pull github:repo
+$ micro.py --raw --enrich --cfg setup-secured-gitee-source-code.cfg --backends git gitee gitee:pull gitee:repo github github:pull github:repo
 
 # 上传 Dashboard。每次修改完 grimoirelab-sigils 可运行该命令更新。
-$ python3 micro.py --panels --cfg setup-secured-gitee-source-code.cfg
+$ micro.py --panels --cfg setup-secured-gitee-source-code.cfg
 ```
 
 大功告成！打开 [http://localhost:5601/](http://localhost:5601/) 即可看到效果。
