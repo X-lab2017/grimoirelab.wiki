@@ -31,6 +31,9 @@ $ cd grimoireelk-gitee
 
 # ===== Make your changes =====
 
+# 先将原来的uninstall，不然覆盖不了
+$ pip3 uninstall grimoire-elk-gitee
+
 # 编译，参考：http://www.bjhee.com/setuptools.html
 $ python3 setup.py develop
 ```
