@@ -52,6 +52,9 @@ $ micro.py --raw --enrich --cfg setup-secured-gitee-source-code.cfg --backends g
 
 # 上传 Dashboard。每次修改完 grimoirelab-sigils 可运行该命令更新。
 $ micro.py --panels --cfg setup-secured-gitee-source-code.cfg
+
+# 如果需要的话，可打开 debug mod
+$ micro.py --panels --cfg setup-secured-gitee-source-code.cfg --debug
 ```
 
 大功告成！打开 [http://localhost:5601/](http://localhost:5601/) 即可看到效果。
