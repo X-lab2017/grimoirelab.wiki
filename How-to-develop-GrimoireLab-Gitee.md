@@ -23,7 +23,7 @@ $ source /tmp/ivenv/bin/activate
 ```
 #### 2、修改 `grimoirelab-elk-gitee` 与 `grimoirelab-sigils` 代码
 ```bash
-$ cd /tmp/repos
+$ cd /tmp/repos && ls
 cereslib  grimoireelk        grimoirelab          kidash      manuscripts  perceval-finos  perceval-mozilla  perceval-puppet  sirmordred
 graal     grimoireelk-gitee  grimoirelab-toolkit  kingarthur  perceval     perceval-gitee  perceval-opnfv    sigils           sortinghat
 
@@ -58,3 +58,8 @@ $ micro.py --panels --cfg setup-secured-gitee-source-code.cfg --debug
 ```
 
 大功告成！打开 [http://localhost:5601/](http://localhost:5601/) 即可看到效果。
+
+## 常见问题
+
+#### Q: 我按步骤修改了`grimoirelab-sigils` 代码，为什么没见效果更新？
+在更新`grimoirelab-sigils` 代码的时候，需要更新 `release_date` 字段，参考 https://github.com/X-lab2017/grimoirelab-sigils/issues/10
