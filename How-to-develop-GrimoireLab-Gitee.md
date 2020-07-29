@@ -21,7 +21,7 @@ $ ./build_grimoirelab -l debug --logfile /tmp/log --build --install --check \
 ```bash
 $ source /tmp/ivenv/bin/activate
 ```
-#### 2、修改 `grimoirelab-elk-gitee` 与 `grimoirelab-sigils` 代码
+#### 2、修改 `grimoirelab-elk-gitee` 代码
 ```bash
 $ cd /tmp/repos && ls
 cereslib  grimoireelk        grimoirelab          kidash      manuscripts  perceval-finos  perceval-mozilla  perceval-puppet  sirmordred
