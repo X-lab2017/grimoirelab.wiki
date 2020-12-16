@@ -2,7 +2,7 @@
 
 * GrimoireLab Introduction
   * [How to run GrimoireLab](https://github.com/X-lab2017/grimoirelab/wiki/How-to-run-GrimoireLab)
-* GrimoireLab-Gitee Intr
+* GrimoireLab-Gitee Introduction
   * [How to run GrimoireLab-Gitee](https://github.com/X-lab2017/grimoirelab/wiki/How-to-run-GrimoireLab-Gitee)
   * [How to develop GrimoireLab-Gitee](https://github.com/X-lab2017/grimoirelab/wiki/How-to-develop-GrimoireLab-Gitee)
   * [grimoirelab-perceval-gitee](https://github.com/X-lab2017/grimoirelab/wiki/grimoirelab-perceval-gitee)
